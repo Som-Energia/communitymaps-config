@@ -1,0 +1,101 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Group",
+      "label": false,
+      "elements": [
+        {
+          "type": "VerticalLayout",
+          "elements": [
+            {
+              "type": "Display",
+              "scope": "#/properties/eie_proposal_info",
+              "options": {
+                "html": "<div class='p-1 border border-transparent empty:hidden text-sm text-gray-500'><p class='mb-2'>L'objectiu del mapa és donar visibilitat a les entitats i empreses que teniu la llum contractada amb Som Energia, per tal de presumir d'utilitzar electricitat 100% renovable i de participar de l'economia social i solidària.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "label": "Informació contractual",
+      "elements": [
+        {
+          "type": "VerticalLayout",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/email",
+              "label": "Correu electrònic"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/vat",
+              "label": "NIF de l'entitat o empresa titular del contracte",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/company_name",
+              "label": "Nom de l'entitat o empresa titular del contracte",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/contract_unique",
+              "label": "Teniu un únic contracte?",
+              "options": {
+                "format": "radio"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "label": "Informació de l'Entitat o Empresa per apareixer al mapa",
+      "elements": [
+        {
+          "type": "VerticalLayout",
+          "label": false,
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/company_comercial_name",
+              "label": "Nom comercial de l'Entitat o Empresa"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/company_address",
+              "label": "Adreça per ser mostrat al mapa"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/company_description",
+              "label": "Breu descripció de l'activitat",
+              "options": {
+                "multi": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/website",
+              "label": "Pàgina web",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

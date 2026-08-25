@@ -1,0 +1,6 @@
+{
+  "eie_title": "<p class='font-bold text-center text-3xl'>{{name}}</p>",
+  "eie_address": "<p class='font-bold text-center text-xl'>{{address}}</p>",
+  "eie_description": "<p class='font-bold text-center text-sm'></p>",
+  "eie_category": "<div class='flex items-center w-fit font-semibold'><i class='relative z-20 fas fa-regular fa-{{category_data.icon_class}} text-base'></i><div class='text-sm cursor-pointer sm:font-semibold text-xs sm:text-sm ml-2'>{{category_data.name}}</div></div>"
+}

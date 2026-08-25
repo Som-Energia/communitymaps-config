@@ -1,0 +1,23 @@
+[DEFAULT]
+protocol = xmlrpc
+[local]
+scheme = http
+host = odoo-maps.local
+port = 8069
+database = odoo
+username = admin
+password = admin
+[dev]
+scheme = https
+host = XXXXXX
+username = XXXXXX
+password = XXXXXX
+port = 443
+database = XXXXXX
+[prod]
+scheme = https
+host = XXXXXX
+username = XXXXXX
+password = XXXXXX
+port = 443
+database = XXXXXX

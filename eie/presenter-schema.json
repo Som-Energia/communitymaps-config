@@ -1,0 +1,24 @@
+{
+    "type":"object",
+    "properties": {
+        "eie_title": {"type": "string", "format": "markdown"},
+        "eie_description": {"type": "string", "format": "markdown"},
+        "eie_address": {"type": "string", "format": "markdown"},
+        "eie_category": {"type": "string", "format": "markdown"},
+        "eie_images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "sequence": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+    }
+}

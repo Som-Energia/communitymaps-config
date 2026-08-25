@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "presenter_model_id": { "type": "integer" },
+    "interaction_method": { "type": "string" },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "vat": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Si la titular del contracte és una persona física, posa el seu NIF"
+    },
+    "company_name": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Si la titular del contracte és una persona física, posa el seu nom"
+    },
+    "contract_unique": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "more"
+      ],
+      "i18n": "contract_unique",
+      "translations": {
+        "yes": "Si",
+        "more": "No, en tenim més d'un contracte al nostre nom"
+      }
+    },
+    "company_comercial_name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "company_address": {
+      "type": "string",
+      "minLength": 2
+    },
+    "company_description": {
+      "type": "string",
+      "minLength": 2
+    },
+    "website": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Ha de començar per https:// o http://"
+    }
+  },
+  "required": [
+    "email",
+    "vat",
+    "company_name",
+    "contract_unique",
+    "company_comercial_name"
+  ]
+}

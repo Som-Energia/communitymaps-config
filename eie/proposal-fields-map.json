@@ -1,0 +1,18 @@
+{
+  "presenter_model_id": {
+    "type": "number_integer",
+    "model_field": "presenter_model_id"
+  },
+  "interaction_method": {
+    "type": "string",
+    "model_field": "interaction_method"
+  },
+  "company_comercial_name": {
+    "type": "string",
+    "model_field": "name"
+  },
+  "company_address": {
+    "type": "string",
+    "model_field": "address_txt"
+  }
+}

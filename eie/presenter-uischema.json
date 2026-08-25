@@ -1,0 +1,50 @@
+{
+  "type":"VerticalLayout",
+  "elements": [
+    {
+      "type": "HorizontalLayout",
+      "elements": [
+        {
+          "type": "Container",
+          "scope": "#/properties/eie_category",
+          "backgroundColor": "#e8f3ec",
+          "textColor": "#153f2d"
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "border": false,
+      "borderColor": "#f0f3ec",
+      "elements": [
+        {
+           "type": "PhotoSliderRenderer",
+           "scope": "#/properties/eie_images",
+           "options": {"maxItems": 1}
+        },
+        {
+          "type": "Display",
+          "scope": "#/properties/eie_title"
+        },
+        {
+          "type": "Display",
+          "scope": "#/properties/eie_address"
+        },
+        {
+          "type": "Display",
+          "scope": "#/properties/eie_description"
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "border": false,
+      "borderColor": "#f0f3ec",
+      "elements": [
+        {
+          "type": "InteractionButtons"
+        }
+      ]
+    }
+  ]
+}
