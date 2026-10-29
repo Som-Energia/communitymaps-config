@@ -1,3 +1,6 @@
 # Local AI runtime state
 .atl/
 *.csv
+*.ini
+eie-images
+*.log
