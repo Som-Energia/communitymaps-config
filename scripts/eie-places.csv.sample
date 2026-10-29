@@ -1,1 +1,1 @@
-Nom del punt;Adreça del punt;Label de la categoria;Descripció del punt;https://adreça_web_del_punt;codi de la categoria (exemple: iccatca8);nom de l'arxiu imatge del punt (trobarem els arxius a la carpeta scripts/eie-images/*)
+Nom del punt;Contracte;Adreça del punt;Descripció del punt;https://adreça_web_del_punt;codi de la categoria (exemple: iccat8);nom de l'arxiu imatge del punt (trobarem els arxius a la carpeta scripts/eie-images/*),posició mapa (lat, lng)
