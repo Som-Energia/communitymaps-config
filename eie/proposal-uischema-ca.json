@@ -92,6 +92,17 @@
               "options": {
                 "showUnfocusedDescription": true
               }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/attachment",
+              "label": "Imatge de l'entitat o empresa",
+              "options": {
+                "uploadType": "image",
+                "accept": ".jpg,.jpeg,.png",
+                "allowedMimeTypes": ["image/jpeg", "image/png"],
+                "maxWidthPx": 400
+              }
             }
           ]
         }

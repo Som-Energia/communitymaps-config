@@ -1,8 +1,4 @@
 {
-  "presenter_model_id": {
-    "type": "number_integer",
-    "model_field": "presenter_model_id"
-  },
   "interaction_method": {
     "type": "string",
     "model_field": "interaction_method"
@@ -14,5 +10,10 @@
   "company_address": {
     "type": "string",
     "model_field": "address_txt"
+  },
+  "attachment": {
+    "type": "one2many_file_upload",
+    "model_field": "place_image_ids",
+    "relation_field": "image_1920"
   }
 }

@@ -1,7 +1,6 @@
 {
   "type": "object",
   "properties": {
-    "presenter_model_id": { "type": "integer" },
     "interaction_method": { "type": "string" },
     "email": {
       "type": "string",
@@ -45,6 +44,10 @@
       "type": "string",
       "minLength": 2,
       "description": "Ha de començar per https:// o http://"
+    },
+    "attachment": {
+      "type": "object",
+      "x-field-type": "file_upload"
     }
   },
   "required": [
