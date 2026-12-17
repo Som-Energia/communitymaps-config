@@ -47,7 +47,8 @@
     },
     "attachment": {
       "type": "object",
-      "x-field-type": "file_upload"
+      "x-field-type": "file_upload",
+      "description": "La imatge ha de ser en format .jpg, .jpeg o png i ha de tenir una amplitud de 400 píxels com a màxim. Pes màxim 2MB."
     }
   },
   "required": [

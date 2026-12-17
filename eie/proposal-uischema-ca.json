@@ -98,10 +98,15 @@
               "scope": "#/properties/attachment",
               "label": "Imatge de l'entitat o empresa",
               "options": {
+                "showUnfocusedDescription": true,
                 "uploadType": "image",
-                "accept": ".jpg,.jpeg,.png",
-                "allowedMimeTypes": ["image/jpeg", "image/png"],
-                "maxWidthPx": 400
+                "maxWidthPx": 400,
+                "allowedMimeTypes": [
+                  "image/png",
+                  "image/jpeg"
+                ],
+                "maxSizeBytes": 2097152,
+                "accept": "image/*"
               }
             }
           ]
