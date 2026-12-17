@@ -25,6 +25,7 @@ No useu aquesta llista per afirmar que un comportament es desitjat. Son observac
 | Secrets | La wiki usa diversos patrons de noms; el codi actual es la font canonica per al frontend: `{COMMUNITY}_HOST` i `{COMMUNITY}_SECRET_TOKEN`. |
 | Crowdfunding | La documentacio antiga enumera tipus que el backend actual no defineix. |
 | Infraestructura | La wiki descriu Ansible, pero no hi ha el repositori de provisionament per confirmar versions, dominis ni rollback. |
+| Centre i zoom per URL (aclarit el 2026-12-17) | L'absencia de parametres de coordenades i zoom no implica que no es pugui alternar l'enquadrament a l'iframe. Configureu `static` i els valors fixos al backend, i afegiu `fitBoundsCentering=1` per activar el calcul dinamic. Vegeu [configuracio: centre i zoom a l'iframe](configuracio.md#centre-i-zoom-a-liframe) per a fonts i prioritats. |
 
 Fonts: `../../community-maps-frontend/doc/data-model.md:13-19`, `../../community-maps-frontend/doc/security.md:9-25`, `../../documentacio.wiki/home/Community-Maps/Configuració-del-mapa-general.md:33-42`, `../../documentacio.wiki/home/DevOps/Deploy-community-maps-frontend.md:113-149`.
 

@@ -10,6 +10,12 @@ Aquest directori es la base de coneixement operativa de Community Maps. Serveix 
 4. Consulteu [operacio.md](operacio.md) abans de desplegar, configurar secrets o administrar contingut.
 5. Reviseu sempre [divergencies-i-validacions.md](divergencies-i-validacions.md) abans de donar una instruccio com a certa.
 
+### Preguntes frequents
+
+| Pregunta | Resposta i referencia |
+|---|---|
+| Es pot fixar centre i zoom a l'iframe o canviar l'enquadrament per URL? | Si: centre i zoom fixos al backend (`static`), i `fitBoundsCentering=1` per activar l'enquadrament dinamic per integracio. No s'accepten coordenades o zoom arbitraris per URL. Vegeu [configuracio: centre i zoom a l'iframe](configuracio.md#centre-i-zoom-a-liframe), amb exemples, prioritats i fonts. |
+
 ## Regla d'evidencia
 
 Cada document usa una d'aquestes etiquetes:
@@ -21,7 +27,7 @@ Cada document usa una d'aquestes etiquetes:
 | **Deduccio** | Inferencia basada en fonts verificades. | Explicar el raonament i no presentar-la com a fet. |
 | **Pendent de validar** | No hi ha prou evidencia local o les fonts discrepen. | Dir-ho clarament i indicar com validar-ho. |
 
-Les referencies de fitxer son relatives al document de `knowledge/` que les conté. La base es una fotografia estatica feta el 2026-08-11; no substitueix proves contra una instancia Odoo ni contra produccio.
+Les referencies de fitxer son relatives al document de `knowledge/` que les conté. La base es una fotografia inicial feta el 2026-08-11, amb revalidacions posteriors datades a les seccions corresponents; no substitueix proves contra una instancia Odoo ni contra produccio.
 
 ## Fonts i prioritat
 

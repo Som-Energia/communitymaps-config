@@ -4,3 +4,4 @@
 *.ini
 eie-images
 *.log
+*.~lock.*
